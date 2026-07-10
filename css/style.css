@@ -432,6 +432,13 @@ section {
   color: var(--text-light);
 }
 
+.portfolio-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .portfolio-content {
   padding: var(--spacing-lg);
 }
