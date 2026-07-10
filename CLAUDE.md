@@ -32,10 +32,10 @@ yancya.works/
 ├── images/
 │   ├── logo.webp           # ロゴ画像（表示用）
 │   ├── logo.png             # ロゴ画像（元データ）
-│   ├── hero-yancya.webp     # ヒーロー背景・OGP画像に流用中
+│   ├── hero-yancya.webp     # ヒーロー背景画像
 │   ├── hero-yancya.png      # ヒーロー背景（元データ）
+│   ├── ogp.jpg               # OGP画像（1200x630）
 │   ├── favicon.ico / favicon.svg / favicon-16x16.png / favicon-32x32.png / favicon-192x192.png / favicon-512x512.png
-│   ├── ogp-placeholder.jpg  # OGP画像プレースホルダー（正式画像未作成、#5で対応予定）
 │   ├── IMAGE_SPEC.md        # 画像仕様
 │   └── README.md            # 画像ディレクトリの説明
 ├── CNAME                  # カスタムドメイン設定
@@ -111,7 +111,6 @@ VS Codeの拡張機能「Live Server」をインストールし、index.htmlを�
 ### 既知の未完了項目（open issue で管理中）
 
 - 実績セクション4項目のうち2項目が画像プレースホルダーのまま（`class="placeholder-image"`）
-- OGP画像がヒーロー画像の流用（正式な1200x630画像は未作成）
 - 詳細は GitHub Issues を参照（ロードマップ: #9）
 
 ### 画像の追加・差し替え
