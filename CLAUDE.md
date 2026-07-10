@@ -16,8 +16,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **HTML/CSS/JavaScript**: フレームワークなしのシンプルな静的サイト
 - **ホスティング**: GitHub Pages
 - **カスタムドメイン**: yancya.works
-- **フォント**: Google Fonts (Noto Sans JP)
-- **お問い合わせフォーム**: Formspree
+- **フォント**: Google Fonts (M PLUS Rounded 1c)
+- **お問い合わせ**: mailto リンク（`captain@yancya.works`）。フォーム送信サービスは不使用
 
 ## File Structure
 
@@ -30,9 +30,14 @@ yancya.works/
 ├── js/
 │   └── main.js            # JavaScript（インタラクション）
 ├── images/
-│   ├── logo.svg           # ロゴ画像
-│   ├── favicon.svg        # ファビコン
-│   └── README.md          # 画像ディレクトリの説明
+│   ├── logo.webp           # ロゴ画像（表示用）
+│   ├── logo.png             # ロゴ画像（元データ）
+│   ├── hero-yancya.webp     # ヒーロー背景・OGP画像に流用中
+│   ├── hero-yancya.png      # ヒーロー背景（元データ）
+│   ├── favicon.ico / favicon.svg / favicon-16x16.png / favicon-32x32.png / favicon-192x192.png / favicon-512x512.png
+│   ├── ogp-placeholder.jpg  # OGP画像プレースホルダー（正式画像未作成、#5で対応予定）
+│   ├── IMAGE_SPEC.md        # 画像仕様
+│   └── README.md            # 画像ディレクトリの説明
 ├── CNAME                  # カスタムドメイン設定
 ├── README.md
 └── CLAUDE.md              # このファイル
@@ -101,32 +106,17 @@ VS Codeの拡張機能「Live Server」をインストールし、index.htmlを�
 
 ## Content Updates
 
-### プレースホルダーの置き換えが必要な箇所
+事業内容・代表者情報・お問い合わせ先はすべて実データが反映済み（プレースホルダーではない）。テキストを更新する場合は「Common Tasks > テキスト内容の変更」を参照。
 
-以下のプレースホルダーを実際の情報に置き換えてください：
+### 既知の未完了項目（open issue で管理中）
 
-**index.html内:**
-- 代表者名（現在: 山田 太郎）
-- 所在地（現在: 〒000-0000 東京都〇〇区〇〇 1-2-3）
-- メールアドレス（現在: contact@yancya.works）
-- 事業内容の詳細テキスト
-- サービス内容（4つのカード）
-- 実績・ポートフォリオ（3つの項目）
-
-**お問い合わせフォーム:**
-- Formspreeのform_idを設定
-  - https://formspree.io/ でアカウント登録
-  - 新しいフォームを作成してform_idを取得
-  - index.html内の `action="https://formspree.io/f/your_form_id"` を更新
+- 実績セクション4項目のうち2項目が画像プレースホルダーのまま（`class="placeholder-image"`）
+- OGP画像がヒーロー画像の流用（正式な1200x630画像は未作成）
+- 詳細は GitHub Issues を参照（ロードマップ: #9）
 
 ### 画像の追加・差し替え
 
-`images/` ディレクトリ内のREADME.mdを参照してください。
-
-推奨する追加画像：
-- `favicon.ico` (従来のブラウザ用)
-- `hero-bg.jpg` (ヒーロー背景、任意)
-- ポートフォリオ用画像
+`images/` ディレクトリ内のREADME.mdおよびIMAGE_SPEC.mdを参照してください。
 
 ## Key Features
 
@@ -228,8 +218,6 @@ VS Codeの拡張機能「Live Server」をインストールし、index.htmlを�
 
 ## Notes
 
-- すべてのコンテンツはプレースホルダーです。実際の事業内容に合わせて更新してください
-- Formspreeの無料プランは月50件までの制限があります
 - カスタムドメインのDNS設定には反映まで時間がかかる場合があります（最大48時間）
 - GitHub Pagesは公開リポジトリで無料、プライベートリポジトリの場合はProプラン以上が必要です
 
@@ -246,12 +234,6 @@ VS Codeの拡張機能「Live Server」をインストールし、index.htmlを�
 - ブラウザキャッシュをクリア（Ctrl+Shift+R / Cmd+Shift+R）
 - CSSファイルのパスが正しいか確認
 - 開発者ツールでエラーを確認
-
-### フォームが送信できない
-
-- Formspreeのform_idが正しく設定されているか確認
-- ネットワークエラーがないか開発者ツールで確認
-- Formspreeの送信制限に達していないか確認
 
 ## Repository Information
 

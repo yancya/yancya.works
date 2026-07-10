@@ -6,41 +6,30 @@
 
 ## 現在のファイル
 
-### プレースホルダー画像
-- `ogp-placeholder.jpg` - OGP画像プレースホルダー (1200x630px)
+### 使用中
+- `logo.webp` - ヘッダーロゴ（表示用）
+- `logo.png` - ロゴの元データ
+- `hero-yancya.webp` - ヒーロー背景画像（現状 OGP 画像にも流用中）
+- `hero-yancya.png` - ヒーロー画像の元データ
 - `favicon.ico` - ファビコン (16x16, 32x32)
-- `favicon-32x32.png` - ファビコン 32x32
+- `favicon.svg` - SVGファビコン
+- `favicon-16x16.png` / `favicon-32x32.png` - ファビコン
 - `favicon-192x192.png` - ファビコン 192x192 (Android用)
 - `favicon-512x512.png` - ファビコン 512x512 (PWA用)
 
-### 旧ファイル（参考用）
-- `logo.svg` - SVGロゴサンプル
-- `favicon.svg` - SVGファビコンサンプル
+### 未使用（プレースホルダー、issue #5 で正式画像に置き換え予定）
+- `ogp-placeholder.jpg` - OGP画像プレースホルダー (1200x630px)
 
-## 追加推奨ファイル
+## 追加予定ファイル（open issue で管理中）
 
-### favicon.ico
-SVGファビコンに加えて、従来のICO形式のファビコンを追加することを推奨します。
+### OGP画像（#5）
+現状 `og:image` はヒーロー画像を流用しているため、正式な 1200x630px の OGP 画像を作成予定。
 
-オンラインツールで変換可能：
-- https://realfavicongenerator.net/
-- https://favicon.io/
-
-### hero-bg.jpg
-ヒーローセクションの背景画像を追加する場合は、以下の仕様を推奨：
-- サイズ: 1920px × 1080px 以上
-- フォーマット: JPEG または WebP
-- 容量: 300KB以下（最適化推奨）
-
-推奨フリー素材サイト：
-- Unsplash (https://unsplash.com/)
-- Pexels (https://www.pexels.com/)
-
-### ポートフォリオ画像
-実績セクションに表示する画像：
-- サイズ: 800px × 600px 推奨
-- フォーマット: JPEG、PNG、または WebP
-- 容量: 各200KB以下推奨
+### ポートフォリオ画像（#6, #10, #11）
+実績セクション4項目のうち2項目が画像プレースホルダーのまま。仕様は `IMAGE_SPEC.md` の「5. 実績・ポートフォリオ画像」節を参照:
+- サイズ: 800x600(4:3) または 1200x800
+- フォーマット: WebP 推奨
+- 容量: 各200KB以下
 
 ## 画像最適化
 
@@ -48,11 +37,4 @@ SVGファビコンに加えて、従来のICO形式のファビコンを追加�
 - TinyPNG (https://tinypng.com/)
 - Squoosh (https://squoosh.app/)
 - ImageOptim (Mac用アプリ)
-
-## WebP形式
-
-モダンブラウザ向けにWebP形式の画像を使用することで、読み込み速度を改善できます。
-
-変換ツール：
-- Squoosh (https://squoosh.app/)
-- cwebp コマンドラインツール
+- cwebp コマンドラインツール（WebP変換）
